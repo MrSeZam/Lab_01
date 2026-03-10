@@ -1,0 +1,26 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Mono&display=swap");
+
+body {
+    font-family: "Roboto Mono", monospace;
+    background-color: rgb(233, 233, 233);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.message-container {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgb(182, 182, 182);
+    width: 100%;
+    max-width: 350px;
+    padding: 20px; /* відступ всередині картки */
+}
+
+.message-text {
+    font-weight: bold;
+    color: rgb(211, 4, 21);
+    font-size: 1.5rem;
+    text-align: center;
+}
